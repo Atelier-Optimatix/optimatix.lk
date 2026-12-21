@@ -87,12 +87,12 @@ export default defineMarkdocConfig({
 			},
 			render: component("./src/components/sections/Services.astro"),
 		},
-		RecentWork: {
+		OurProducts: {
 			attributes: {
 				title: { type: String, render: "title", required: true },
 				buttons: { type: Array, render: "buttons", required: true },
 			},
-			render: component("./src/components/sections/RecentWork.astro"),
+			render: component("./src/components/sections/OurProducts.astro"),
 		},
 		Testimonial: {
 			attributes: {
