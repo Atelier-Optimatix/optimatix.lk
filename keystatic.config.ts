@@ -27,7 +27,7 @@ export default config({
 	},
 	ui: {
 		brand: {
-			name: "Your Company",
+			name: "Atelier Optimatix",
 			mark: BrandMarkComponent,
 		},
 	},
@@ -465,9 +465,9 @@ export default config({
 							icon: GeneralIcon({ ariaHidden: true }),
 							schema: {},
 						}),
-						RecentWork: block({
-							label: "RecentWork",
-							description: "RecentWork",
+						OurProducts: block({
+							label: "OurProducts",
+							description: "OurProducts",
 							icon: GeneralIcon({ ariaHidden: true }),
 							schema: {
 								title: fields.text({
